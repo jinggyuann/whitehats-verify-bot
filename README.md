@@ -38,6 +38,8 @@ sequenceDiagram
     B->>P: Grants the participant role,<br/>shows team and school
 ```
 
+Registrations are collected in a Google Sheet. A local script cleans the export and loads it into MongoDB, and that is what the bot checks against.
+
 - **Three-way match.** The name, the email and the Discord username all have to match one registration, so knowing someone's email is not enough to take their place.
 - **Short-lived codes.** Codes are generated with Python's `secrets` module, expire after 10 minutes, and can only be requested once a minute.
 - **Teammates stay private.** After verifying, a participant sees their team roster with names partly redacted.
@@ -83,7 +85,7 @@ events/
     on_message.py       Command routing
 database/               A small helper over MongoDB that reads and writes by dotted path
 email_templates/        The HTML emails
-data_conversion/        Turns the registration spreadsheet export into JSON for .inject
+data_conversion/        Turns the Google Sheet export of registrations into JSON for .inject
 ```
 
 - **Commands and events load themselves.** `main.py` scans the folders at startup, so adding a command means adding one file with a `cmd_name` and an `execute` function.
