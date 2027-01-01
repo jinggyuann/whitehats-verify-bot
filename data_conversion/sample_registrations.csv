@@ -1,0 +1,7 @@
+Team Name,Full Name,School,Email,Phone Number,Dietary Requirements,Attending Sponsor Day?,Tele Handle,Discord Handle,Non-Tech?,Remarks,Sent Confirmation?,Attendance
+Null Pointers,Sample Person One,Example University,person.one@example.com,00000001,Nil,Yes,@sample_one,sampleone,No,,TRUE,TRUE
+Null Pointers,Sample Person Two,Example University,person.two@example.com,00000002,Vegetarian,No,@sample_two,sampletwo,No,,TRUE,FALSE
+Null Pointers,Sample Person Three,Example Polytechnic,person.three@example.com,00000003,Nil,Yes,@sample_three,samplethree,Yes,First hackathon,TRUE,TRUE
+Stack Smashers,Sample Person Four,Example Polytechnic,person.four@example.com,00000004,Halal,Yes,@sample_four,samplefour,No,,FALSE,FALSE
+Stack Smashers,Sample Person Five,Example University,not-an-email,00000005,Nil,No,@sample_five,samplefive,No,Email needs fixing,FALSE,FALSE
+Stack Smashers,Sample Person Six,Example University,person.six@example.com,00000006,Nil,Yes,@sample_six,,No,No Discord handle given,TRUE,TRUE

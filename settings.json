@@ -1,0 +1,5 @@
+{
+    "prefix": ".",
+    // database is main (for main server) and test (for test server)
+    "database": "main" 
+}

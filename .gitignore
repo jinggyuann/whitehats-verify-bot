@@ -1,0 +1,11 @@
+.env
+__pycache__/
+*.pyc
+.venv/
+.history/
+
+# real registration data never belongs in the repo
+data_conversion/*.csv
+!data_conversion/sample_registrations.csv
+data_conversion/output.json
+*.xlsx
